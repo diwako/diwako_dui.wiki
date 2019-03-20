@@ -23,6 +23,7 @@ Shows icons directly on units in your squad. Highlights squad leaders, medics or
 ## Buddy
 ### Description
 Used to add the buddy feature. It is possible to assign a buddy status to a squad mate, this unit will then get a unique icon on radar, namelist and indicators.
+Adding a squad mate as buddy is either via scroll wheel menu or with ACE interactions when using ACE3. Additionally for ACE, if the team management node is available, the add and remove buddy action is found in that node, otherwise it is on the root interaction menu.
 ### Requirements
 - DUI Main
 
