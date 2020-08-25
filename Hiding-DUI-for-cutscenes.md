@@ -4,6 +4,8 @@ The variable `diwako_dui_main_toggled_off` is used for the built in toggle featu
 
 Recommended example:
 ```sqf
+// this script needs to run on the machine that is viewing a cutscene!
+
 // get current state of variable, missionNameSpace used to catch error when machine is not running DUI
 private _state = missionNameSpace getVariable ["diwako_dui_main_toggled_off", false];
 
