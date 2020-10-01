@@ -27,3 +27,8 @@ Adding a squad mate as buddy is either via scroll wheel menu or with ACE interac
 ### Requirements
 - DUI Main
 
+## Nametags
+### Description
+Adds nametags to units when looking at them. The nametags show name of the unit, group and can also show rank.
+### Requirements
+- DUI Main
