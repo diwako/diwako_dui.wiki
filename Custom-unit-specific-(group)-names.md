@@ -1,7 +1,7 @@
 # Custom unit names
 Beginning with DUI version 1.9.0 a feature has been added which allows mission makers to change the shown unit name on namelist and nametags.
 
-To do so, write the variable `diwako_dui_main_name` directly onto the unit with the desired name.
+To do so, write the variable `diwako_dui_main_customName` directly onto the unit with the desired name.
 
 Example:
 ```sqf
