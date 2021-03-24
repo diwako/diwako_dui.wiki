@@ -17,7 +17,7 @@ player setVariable ["ACE_name", "Hans Wurst", true];
 ```
 
 # Custom group names
-With version 1.9.0 is it possible to give unit a custom group name. It will then ignore the mission set or generated group name and use the custom one instead. For example this name will then be shown on a units DUI nametag.
+With version 1.9.0 is it possible to give a unit a custom group name. It will then ignore the mission set or generated group name and use the custom one instead. For example this name will then be shown on a units DUI nametag.
 
 ```sqf
 // change custom group name
