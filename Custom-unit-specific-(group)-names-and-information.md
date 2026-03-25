@@ -38,5 +38,6 @@ To use this feature you just need to write the `diwako_dui_nametags_customInfo` 
 As example:
 
 ```sqf
+// add custom name tag information
 player setVariable ["diwako_dui_nametags_customInfo", "Village Idiot", true];
 ```
