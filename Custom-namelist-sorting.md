@@ -25,7 +25,7 @@ If something else than code is found in the variable, DUI will not sort the name
 
 It is possible to tell DUI the priority of sorting the namelist without relying on a custom function, it is more limited, but often if you just want colors to be reordered it is enough.
 
-The CBA namespace named diwako_dui_radar_sortNamespace is used to sort the list. First it will sort via color, the order is **ascending**, thus options with the lowest number takes priority. If there are collisions, such as multiple people with the same team color it will sort via rank, which also can be adjusted if needed.
+The CBA namespace named `diwako_dui_radar_sortNamespace` is used to sort the list. First it will sort via color, the order is **ascending**, thus options with the lowest number takes priority. If there are collisions, such as multiple people with the same team color it will sort via rank, which also can be adjusted if needed.
 
 You can set the values any time **after pre-init**, that is post-init, initPlayerLocal.sqf etc
 
