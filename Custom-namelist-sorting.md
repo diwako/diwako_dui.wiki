@@ -21,7 +21,7 @@ diwako_dui_radar_customSort = {
 
 If something else than code is found in the variable, DUI will not sort the names at all. If a wrong output format is found for the return value it will display a message using CBA notify and will not sort the names in the list.
 
-## Custom Namelist order
+## Custom namelist order
 
 It is possible to tell DUI the priority of sorting the namelist without relying on a custom function, it is more limited, but often if you just want colors to be reordered it is enough.
 
