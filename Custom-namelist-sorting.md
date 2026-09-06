@@ -29,6 +29,8 @@ The CBA namespace named `diwako_dui_radar_sortNamespace` is used to sort the lis
 
 You can set the values any time **after pre-init**, that is post-init, initPlayerLocal.sqf etc
 
+**Make sure there are no numbers be reused in each category!** Color must not have the same number used, and rank must not have the same number used. It is fine if a color and rank have the same number.
+
 ```sqf
 // default values
 diwako_dui_radar_sortNamespace setVariable ["main", 4];
